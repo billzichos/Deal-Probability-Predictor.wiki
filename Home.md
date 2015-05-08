@@ -6,7 +6,7 @@ It is updated with the target variable after 180 days.
 Quarterly files are accumulated into a single file.
 70% of this file is set aside for training an algorithm.
 
-1. Develop SQL to pull currently open Deals - The Snapshot
+1. Develop [SQL](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/DealProbabilityPredictor.sql) to pull currently open Deals - The Snapshot
 2. Develop SQL generator that 180 days later, will pull the statuses for each of the deals pulled in step 1.
 3. Create and Outlook Calendar appointment for 180 days in the future, with this SQL attached.
 4. When the time comes, execute the query and apply the results to The Snapshot.
