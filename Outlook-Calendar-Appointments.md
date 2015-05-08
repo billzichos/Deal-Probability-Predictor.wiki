@@ -1,0 +1,1 @@
+How do we leverage R to automatically create an Outlook Calendar appointment?
