@@ -8,7 +8,7 @@ Quarterly files are accumulated into a single file.
 
 1. Develop [SQL](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/DealProbabilityPredictor.sql) to pull currently open Deals - The Snapshot
 2. Develop SQL generator that 180 days later, will pull the statuses for each of the deals pulled in step 1.
-3. Create and Outlook Calendar appointment for 180 days in the future, with this SQL attached.
+3. Create and [Outlook Calendar appointment](https://github.com/billzichos/Deal-Probability-Predictor/wiki/Outlook-Calendar-Appointments) for 180 days in the future, with this SQL attached.
 4. When the time comes, execute the query and apply the results to The Snapshot.
 5. Remove any records from The Snapshot that are still open (they will get picked up in the future).
 6. Copy The Snapshot into an accumulating Deal file.
