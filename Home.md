@@ -2,7 +2,7 @@ Welcome to the Deal-Probability-Predictor wiki!
 
 **The data.**
 Data is captured quarterly.
-It is updated with the target variable after 180 days.
+The target variable is updated after 180 days.
 Quarterly files are accumulated into a single file.
 70% of this file is set aside for training an algorithm.
 
