@@ -8,7 +8,7 @@ Two components have been developed to source the data we need for this research.
 
 **The data.**
 
-Snapshot.
+*Snapshot.*
 
 Every 60 days we will take a snapshot of what the open deal pipeline looks like including the factors described in the README.  The end result is a private directory full of files named OpenDeals[yyyymmdd].csv that we will watch over time.  As the deals in these files close over time we will mark them as won or lost (the target variable).
 
@@ -18,7 +18,7 @@ So far we have collected the following files which are proprietary and cannot be
 - OpenDeals20150601.csv
 - OpenDeals20150804.csv
 
-Running Status.
+*Running Status.*
 
 Every week we will overwrite a results.csv file that simply lists all deals (open or closed) and their statuses.  We will use this file to update the target variable in the snapshot files above with the latest information.
 
