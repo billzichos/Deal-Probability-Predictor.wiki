@@ -2,6 +2,7 @@ Welcome to the Deal-Probability-Predictor wiki!
 
 **The extraction.**
 Two components have been developed to source the data we need for this research.
+
 1. Open Deal Snapshot SQL script
 2. Deal Status SQL script
 
