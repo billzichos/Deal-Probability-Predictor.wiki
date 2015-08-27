@@ -6,10 +6,13 @@ The target variable is updated after 180 days.
 Bi-monthly files are accumulated into a single file.
 70% of this file is set aside for training an algorithm.
 
-1. Develop [SQL](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/DealProbabilityPredictor.sql) to pull currently open Deals.
+1. Develop [SQL](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/DealProbabilityPredictor.sql) to pull currently open Deals.  Archive these files somewhere safe so we can reproduce our research later.
     - OpenDeals20150508.csv
     - OpenDeals20150601.csv
     - OpenDeals20150804.csv
+2. Develop a SQL script that produces simply the Deal Number and Status (the source of our target variable).
+3. Develop an R script that updates the target variable in the OpenDeals*.csv files based on the latest information in the *results.csv* file generated in step 2.
+4. When we think we have enough data to work with, combine the completed deals in all the OpenDeals*.csv files into a single accumulating *CompletedDeals.csv* file.
 2. Create an [Outlook Calendar appointment](https://github.com/billzichos/Deal-Probability-Predictor/wiki/Outlook-Calendar-Appointments) for 180 days in the future, with a reminder to update the target variable on the records captured in step 1.
 3. Develop a SQL generator that, 180 days later, will do the following:
     a. Remove any records from The Snapshot that are still open (they will get picked up in the future).
