@@ -9,6 +9,7 @@ Quarterly files are accumulated into a single file.
 1. Develop [SQL](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/DealProbabilityPredictor.sql) to pull currently open Deals.
     - OpenDeals20150508.csv
     - OpenDeals20150601.csv
+    - OpenDeals20150804.csv
 2. Create an [Outlook Calendar appointment](https://github.com/billzichos/Deal-Probability-Predictor/wiki/Outlook-Calendar-Appointments) for 180 days in the future, with a reminder to update the target variable on the records captured in step 1.
 3. Develop a SQL generator that, 180 days later, will do the following:
     a. Remove any records from The Snapshot that are still open (they will get picked up in the future).
