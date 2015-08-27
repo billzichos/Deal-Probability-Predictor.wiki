@@ -3,8 +3,8 @@ Welcome to the Deal-Probability-Predictor wiki!
 **The extraction.**
 Two components have been developed to source the data we need for this research.
 
-1. Open Deal Snapshot SQL [script](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/DealProbabilityPredictor.sql)
-2. Deal Status SQL [script](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/Deal_Status.sql)
+1. Open Deal Snapshot SQL [script](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/DealProbabilityPredictor.sql).
+2. Deal Status SQL [script](https://github.com/billzichos/Deal-Probability-Predictor/blob/master/Deal_Status.sql).
 
 **The data.**
 Data is captured every 60 days.
