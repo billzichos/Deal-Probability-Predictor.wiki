@@ -19,7 +19,7 @@ So far we have collected the following files which are proprietary and cannot be
 - OpenDeals20150804.csv
 - OpenDeals20151001.csv
 
-*Running Status.*
+*Deal Status.*
 
 Every week we will overwrite a results.csv file that simply lists all deals (open or closed) and their statuses.  We will use this file to update the target variable in the snapshot files above with the latest information.
 
